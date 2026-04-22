@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Toshkent Oshxonasi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(185, 185, 200);
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background-color: rgb(21, 8, 50);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #00d4ff;
+        }
+
+        .logo {
+            color: #00d4ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        .sarlavha {
+            color: #ffffff;
+            text-align: center;
+            padding: 40px;
+            font-size: 28px;
+        }
+
+        .sarlavha span {
+            color: #00d4ff;
+        }
+
+        .kartalar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .karta {
+            background-color: #16213e;
+            border: 1px solid #00d4ff;
+            border-radius: 12px;
+            padding: 25px;
+            width: 220px;
+            text-align: center;
+        }
+
+        .karta-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .karta h3 {
+            color: #00d4ff;
+            margin-bottom: 8px;
+        }
+
+        .karta p {
+            color: #aaaaaa;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .tugma {
+            background-color: #00d4ff;
+            color: #16213e;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .tugma:hover {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Toshkent Oshxonasi</div>
+        <ul class="nav-links">
+            <li><a href="#">Bosh sahifa</a></li>
+            <li><a href="#">Biz haqimizda</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <h2 class="sarlavha">
+        Toshkent <span>Oshxonasi</span>
+    </h2>
+
+    <div class="kartalar">
+
+        <div class="karta">
+            <div class="karta-icon">🍛✨</div>
+            <h3>Osh</h3>
+            <p>1 kg — 70 000 so'm</p>
+            <button class="tugma">Buyurtma</button>
+        </div>
+
+        <div class="karta">
+            <div class="karta-icon">🥩🌿</div>
+            <h3>Mol go'shti</h3>
+            <p>1 kg — 120 000 so'm</p>
+            <button class="tugma">Buyurtma</button>
+        </div>
+
+        <div class="karta">
+            <div class="karta-icon">🍖</div>
+            <h3>Shashlik</h3>
+            <p>1 dona — 27 000 so'm</p>
+            <button class="tugma">Buyurtma</button>
+        </div>
+
+        <div class="karta">
+            <div class="karta-icon">🍲</div>
+            <h3>Sho'rva</h3>
+            <p>1 kosa — 54 000 so'm</p>
+            <button class="tugma">Buyurtma</button>
+        </div>
+
+        <div class="karta">
+            <div class="karta-icon">🍟😋</div>
+            <h3>Kartoshka fri</h3>
+            <p>400 gramm — 30 000 so'm</p>
+            <button class="tugma">Buyurtma</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
